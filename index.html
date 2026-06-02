@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>agro futuro</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Futuro Sustentável do Agro no Brasil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-icons/6.0.0/css/all.min.css">
+    
+    <style>
+        /* --- ESTILOS (CSS) --- */
+        :root {
+            --primary: #2d6a4f;
+            --primary-light: #52b788;
+            --secondary: #d8f3dc;
+            --dark: #1b4332;
+            --text: #2d3748;
+            --bg: #f8f9fa;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Header & Navegação */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-light);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(27, 67, 50, 0.7), rgba(27, 67, 50, 0.8)), 
+                        url('https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 2rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            background-color: var(--primary-light);
+            color: var(--dark);
+            padding: 0.75rem 2rem;
+            border: none;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            background-color: var(--secondary);
+        }
+
+        /* Seções de Conteúdo */
+        .container {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--dark);
+            margin-bottom: 3rem;
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary-light);
+            margin: 0.5rem auto 0;
+            border-radius: 2px;
+        }
+
+        /* Grid de Pilares */
+        .grid-pilares {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .card {
+            background-color: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Seção Detalhada / Info */
+        .info-block {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            margin-bottom: 4rem;
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .info-block:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .info-text {
+            flex: 1;
+        }
+
+        .info-text h3 {
+            color: var(--dark);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .info-img {
+            flex: 1;
+            width: 100%;
+            max-height: 350px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        /* Seção do Quiz */
+        .quiz-section {
+            background-color: var(--dark);
+            color: var(--white);
+            padding: 4rem 2rem;
+            border-radius: 20px;
+            max-width: 800px;
+            margin: 4rem auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .quiz-container {
+            margin-top: 2rem;
+        }
+
+        .quiz-options {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .option-btn {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            padding: 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            text-align: left;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .option-btn:hover:not([disabled]) {
+            background-color: rgba(255, 255, 255, 0.2);
+            border-color: var(--primary-light);
+        }
+
+        .option-btn.correct {
+            background-color: #2a9d8f !important;
+            border-color: #2a9d8f;
+        }
+
+        .option-btn.wrong {
+            background-color: #e63946 !important;
+            border-color: #e63946;
+        }
+
+        .quiz-feedback {
+            font-weight: 600;
+            margin-top: 1rem;
+            min-height: 24px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--secondary);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2rem; }
+            .info-block, .info-block:nth-child(even) {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                🌱 AgroFuturo BR
+            </div>
+            <ul class="nav-links">
+                <li><a href="#tecnologia">Tecnologia</a></li>
+                <li><a href="#preservacao">Preservação</a></li>
+                <li><a href="#quiz">Desafio Quiz</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>O Futuro do Agro é Verde e Inteligente</h1>
+        <p>Como a união entre a tecnologia de ponta e a conservação ambiental está transformando o Brasil na maior potência agro-sustentável do planeta.</p>
+        <a href="#tecnologia" class="btn">Explore a Revolução</a>
+    </section>
+
+    <div class="container">
+        
+        <h2 class="section-title">Os Três Pilares da Mudança</h2>
+        <div class="grid-pilares">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1560732488-6b0df240254a?auto=format&fit=crop&w=500&q=80" alt="Drones no campo" class="card-img">
+                <div class="card-content">
+                    <h3>Agricultura de Precisão</h3>
+                    <p>Uso de sensores, IoT e inteligência artificial para aplicar insumos na quantidade exata, evitando desperdícios e protegendo o solo.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=500&q=80" alt="Floresta e plantação integrada" class="card-img">
+                <div class="card-content">
+                    <h3>Sistemas ILPF</h3>
+                    <p>A Integração Lavoura-Pecuária-Floresta otimiza o uso da terra, regenera pastagens degradadas e neutraliza emissões de carbono.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1463123081488-729f60803521?auto=format&fit=crop&w=500&q=80" alt="Biotecnologia laboratório" class="card-img">
+                <div class="card-content">
+                    <h3>Biotecnologia</h3>
+                    <p>Desenvolvimento de sementes mais resistentes a pragas e períodos de seca, diminuindo a dependência de defensivos químicos.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="tecnologia">
+            <h2 class="section-title">Tecnologia Conectada ao Campo</h2>
+            
+            <div class="info-block">
+                <div class="info-text">
+                    <h3>Drones e Satélites de Monitoramento</h3>
+                    <p>O monitoramento aéreo revolucionou a detecção de pragas e focos de desmatamento ilegal. Com imagens hiperespectrais, os produtores conseguem identificar o estresse hídrico ou nutricional de uma planta antes mesmo que os olhos humanos possam ver, permitindo uma ação cirúrgica e altamente sustentável.</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1527525443983-6e60c75ffe46?auto=format&fit=crop&w=600&q=80" alt="Drone agrícola" class="info-img">
+            </div>
+        </div>
+
+        <div id="preservacao">
+            <h2 class="section-title">Preservação Ativa e Crédito de Carbono</h2>
+            
+            <div class="info-block">
+                <div class="info-text">
+                    <h3>O Código Florestal e o Mercado Verde</h3>
+                    <p>O agro moderno brasileiro entende que manter a floresta em pé gera valor. Através do Cadastro Ambiental Rural (CAR) e dos mercados regulados de Créditos de Carbono, os produtores rurais estão sendo financeiramente recompensados por preservar áreas de reserva legal e APPs (Áreas de Preservação Permanente), tornando a conservação um negócio rentável.</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=600&q=80" alt="Reflorestamento e broto" class="info-img">
+            </div>
+        </div>
+
+        <div id="quiz" class="quiz-section">
+            <h2 style="text-align: center;">Desafio AgroSustentável</h2>
+            <p style="text-align: center; color: var(--secondary);">Será que você conhece o potencial do novo agro brasileiro?</p>
+            
+            <div class="quiz-container">
+                <h3 id="quiz-question">Carregando pergunta...</h3>
+                <div class="quiz-options" id="quiz-options">
+                    </div>
+                <p id="quiz-feedback" class="quiz-feedback"></p>
+                <button id="next-btn" class="btn" style="display: none; margin-top: 1rem;">Próxima Pergunta</button>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 AgroFuturo Sustentável BR. Tecnologia a serviço do planeta.</p>
+    </footer>
+
+    <script>
+        // --- COMPORTAMENTO (JAVASCRIPT) ---
+        const quizData = [
+            {
+                question: "O que significa a sigla ILPF no contexto da sustentabilidade?",
+                options: [
+                    "Indústria de Lavoura, Pecuária e Ferramentas",
+                    "Integração Lavoura-Pecuária-Floresta",
+                    "Incentivo de Leis para Produtores de Frutas",
+                    "Instituição de Logística e Produção Florestal"
+                ],
+                correct: 1,
+                explanation: "Correto! A Integração Lavoura-Pecuária-Floresta associa diferentes sistemas produtivos em uma mesma área, poupando espaço e absorvendo carbono."
+            },
+            {
+                question: "Como os drones auxiliam diretamente na sustentabilidade do agro?",
+                options: [
+                    "Substituindo tratores na colheita pesada",
+                    "Fazendo a entrega física de mercadorias para cidades",
+                    "Detectando falhas ou pragas com precisão, reduzindo o desperdício de insumos",
+                    "Alterando o clima local para provocar chuvas"
+                ],
+                correct: 2,
+                explanation: "Exato! Com imagens precisas, aplica-se defensivos e água apenas onde é estritamente necessário."
+            },
+            {
+                question: "Qual o principal objetivo dos Créditos de Carbono no agronegócio?",
+                options: [
+                    "Aumentar o imposto pago pelos agricultores",
+                    "Recompensar financeiramente produtores que mantêm florestas em pé e reduzem emissões",
+                    "Substituir o papel moeda nas transações de sementes",
+                    "Financiar apenas a compra de grandes maquinários poluentes"
+                ],
+                correct: 1,
+                explanation: "Muito bem! O mercado de carbono transforma a conservação ambiental em um ativo financeiro vantajoso."
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+
+        const questionEl = document.getElementById("quiz-question");
+        const optionsContainer = document.getElementById("quiz-options");
+        const feedbackEl = document.getElementById("quiz-feedback");
+        const nextBtn = document.getElementById("next-btn");
+
+        function loadQuestion() {
+            resetState();
+            let currentQuestion = quizData[currentQuestionIndex];
+            questionEl.innerText = `${currentQuestionIndex + 1}. ${currentQuestion.question}`;
+
+            currentQuestion.options.forEach((option, index) => {
+                const button = document.createElement("button");
+                button.innerText = option;
+                button.classList.add("option-btn");
+                button.addEventListener("click", () => selectOption(index));
+                optionsContainer.appendChild(button);
+            });
+        }
+
+        function resetState() {
+            feedbackEl.innerText = "";
+            nextBtn.style.display = "none";
+            while (optionsContainer.firstChild) {
+                optionsContainer.removeChild(optionsContainer.firstChild);
+            }
+        }
+
+        function selectOption(selectedIndex) {
+            const currentQuestion = quizData[currentQuestionIndex];
+            const buttons = optionsContainer.querySelectorAll(".option-btn");
+            
+            buttons.forEach((btn, index) => {
+                btn.disabled = true; // Desabilita todos após a escolha
+                if (index === currentQuestion.correct) {
+                    btn.classList.add("correct");
+                }
+                if (index === selectedIndex && selectedIndex !== currentQuestion.correct) {
+                    btn.classList.add("wrong");
+                }
+            });
+
+            if (selectedIndex === currentQuestion.correct) {
+                feedbackEl.innerText = currentQuestion.explanation;
+                feedbackEl.style.color = "#52b788";
+                score++;
+            } else {
+                feedbackEl.innerText = "Ops, resposta incorreta. " + currentQuestion.explanation;
+                feedbackEl.style.color = "#e63946";
+            }
+
+            nextBtn.style.display = "inline-block";
+        }
+
+        nextBtn.addEventListener("click", () => {
+            currentQuestionIndex++;
+            if (currentQuestionIndex < quizData.length) {
+                loadQuestion();
+            } else {
+                showResults();
+            }
+        });
+
+        function showResults() {
+            resetState();
+            questionEl.innerText = `Quiz Concluído!`;
+            feedbackEl.innerText = `Você acertou ${score} de ${quizData.length} perguntas. O futuro do agro depende de conhecimento!`;
+            feedbackEl.style.color = "var(--white)";
+            nextBtn.innerText = "Refazer Quiz";
+            nextBtn.style.display = "inline-block";
+            nextBtn.onclick = () => {
+                currentQuestionIndex = 0;
+                score = 0;
+                nextBtn.innerText = "Próxima Pergunta";
+                nextBtn.onclick = null; // Reseta o ponteiro de clique padrão
+                loadQuestion();
+            };
+        }
+
+        // Inicializa o quiz ao carregar a página
+        loadQuestion();
+    </script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
